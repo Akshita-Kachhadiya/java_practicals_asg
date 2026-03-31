@@ -1,0 +1,5 @@
+ejb/ProducrtSessionBean.class
+com/mycompany/q3/resources/JakartaEE10Resource.class
+servlet/ProductServlet.class
+com/mycompany/q3/JakartaRestConfiguration.class
+ejb/ProducrtSessionBeanLocal.class
